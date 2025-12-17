@@ -1,0 +1,11 @@
+torch>=1.8.0
+numpy>=1.19.0
+pettingzoo==1.22.2  # HARL requires this specific version
+supersuit==3.7.0    # HARL requires this specific version
+absl-py>=1.0.0
+matplotlib>=3.3.0
+tensorboard>=2.5.0
+pyyaml>=5.4.0
+gym>=0.21.0
+pygame>=2.0.0  # Required for MPE environments
+
